@@ -1,0 +1,1 @@
+Buka index.html melalui Live Server. APK sudah tersedia. Untuk GitHub Pages, unggah semua isi folder ini ke root repository, lalu Settings > Pages > Deploy from a branch > main > / (root) > Save. Preview adalah ilustrasi, simulator tidak memproses transaksi. GSAP dan Lenis membutuhkan internet. APK debug untuk pengujian.
